@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Face Attendance Dashboard</title>
+    <style>
+        body { font-family: Arial; background: #0f172a; color: white; text-align: center; }
+        table { border-collapse: collapse; width: 70%; margin: auto; background: white; color: black; }
+        th, td { padding: 10px; border: 1px solid black; }
+        th { background: #2563eb; color: white; }
+        button { padding: 10px 20px; background: #22c55e; border: none; font-size: 16px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+<h1>📊 Face Recognition Attendance Dashboard</h1>
+
+<a href="/download">
+<button>⬇ Download Attendance CSV</button>
+</a>
+
+<table>
+<tr>
+    <th>Name</th>
+    <th>Time</th>
+</tr>
+
+{% for row in data %}
+<tr>
+    <td>{{ row["Name"] }}</td>
+    <td>{{ row["Time"] }}</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>
